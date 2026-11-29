@@ -3,3 +3,4 @@
 .ipynb_checkpoints
 PRIO_files/meetings.tsv
 PRIO_files/speeches.tsv
+.ipynb_checkpoints/*
