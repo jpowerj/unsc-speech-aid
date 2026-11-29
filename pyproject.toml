@@ -6,10 +6,13 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "boto3>=1.44.13",
+    "fsspec>=2026.9.0",
     "ipykernel>=7.4.0",
     "numpy>=2.5.5",
     "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
     "pyspark==4.1.2",
+    "s3fs>=0.4.2",
     "setuptools>=84.2.1",
     "spark-nlp>=7.0.1",
     "spark-nlp-display>=5.0",
